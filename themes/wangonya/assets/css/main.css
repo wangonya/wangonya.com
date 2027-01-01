@@ -132,6 +132,25 @@ img {
   margin: var(--space-2) auto;
 }
 
+figure {
+  margin: var(--space-2) 0;
+}
+
+figure img {
+  margin: 0 auto;
+}
+
+figcaption {
+  margin-top: var(--space-1);
+  font-size: var(--font-size-meta);
+  color: var(--color-muted);
+  text-align: center;
+}
+
+figcaption p {
+  margin: 0;
+}
+
 table {
   border-collapse: collapse;
   margin: var(--space-2) auto;
